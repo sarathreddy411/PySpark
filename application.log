@@ -1,0 +1,9 @@
+INFO Application started
+INFO Reading input file
+ERROR Failed to read file
+INFO Retrying operation
+ERROR Connection timeout
+WARN High memory usage
+INFO Operation completed
+ERROR Failed to write output
+INFO Application stopped
