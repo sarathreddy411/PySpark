@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,phone,city,state,country,registration_date,customer_segment,date_of_birth
+1,Rahul,Sharma,rahul.sharma1@gmail.com,9876543201,Bengaluru,Karnataka,India,2023-08-17,Premium,1988-07-23
+2,Priya,Reddy,priya.reddy2@gmail.com,9876543202,Hyderabad,Telangana,India,2024-07-17,Standard,1993-06-29
+3,Arun,Kumar,arun.kumar3@gmail.com,9876543203,Chennai,Tamil Nadu,India,2024-04-02,Basic,1991-02-17
+4,Sneha,Patel,sneha.patel4@gmail.com,9876543204,Mumbai,Maharashtra,India,2023-07-29,Premium,2000-03-25
+5,Vikram,Das,vikram.das5@gmail.com,9876543205,Pune,Maharashtra,India,2023-06-28,Standard,2001-03-30
+6,Anjali,Verma,anjali.verma6@gmail.com,9876543206,Delhi,Delhi,India,2025-05-14,Basic,1988-09-17
+7,Kiran,Rao,kiran.rao7@gmail.com,9876543207,Kochi,Kerala,India,2023-03-03,Premium,1990-02-06
+8,Meena,Iyer,meena.iyer8@gmail.com,9876543208,Vijayawada,Andhra Pradesh,India,2024-03-23,Standard,1993-03-20
+9,Ravi,Singh,ravi.singh9@gmail.com,9876543209,Bengaluru,Karnataka,India,2025-10-31,Basic,2001-07-02
+10,Pooja,Nair,pooja.nair10@gmail.com,9876543210,Hyderabad,Telangana,India,2023-02-24,Premium,2000-08-02
+11,Rahul,Sharma,rahul.sharma11@gmail.com,9876543211,Chennai,Tamil Nadu,India,2024-02-12,Standard,2000-03-22
+12,Priya,Reddy,priya.reddy12@gmail.com,9876543212,Mumbai,Maharashtra,India,2025-05-09,Basic,1992-12-10
+13,Arun,Kumar,arun.kumar13@gmail.com,9876543213,Pune,Maharashtra,India,2025-07-08,Premium,2001-03-20
+14,Sneha,Patel,sneha.patel14@gmail.com,9876543214,Delhi,Delhi,India,2024-07-23,Standard,1988-02-23
+15,Vikram,Das,vikram.das15@gmail.com,9876543215,Kochi,Kerala,India,2023-11-23,Basic,1997-06-24
+16,Anjali,Verma,anjali.verma16@gmail.com,9876543216,Vijayawada,Andhra Pradesh,India,2024-11-27,Premium,1994-03-26
+17,Kiran,Rao,kiran.rao17@gmail.com,9876543217,Bengaluru,Karnataka,India,2023-11-15,Standard,1992-10-29
+18,Meena,Iyer,meena.iyer18@gmail.com,9876543218,Hyderabad,Telangana,India,2024-11-20,Basic,1990-04-17
+19,Ravi,Singh,ravi.singh19@gmail.com,9876543219,Chennai,Tamil Nadu,India,2023-07-09,Premium,1996-07-09
+20,Pooja,Nair,pooja.nair20@gmail.com,9876543220,Mumbai,Maharashtra,India,2023-07-18,Standard,1996-01-19
+21,Rahul,Sharma,rahul.sharma21@gmail.com,9876543221,Pune,Maharashtra,India,2024-12-05,Basic,2001-07-16
+22,Priya,Reddy,priya.reddy22@gmail.com,9876543222,Delhi,Delhi,India,2024-06-25,Premium,1988-12-21
+23,Arun,Kumar,arun.kumar23@gmail.com,9876543223,Kochi,Kerala,India,2025-07-29,Standard,2000-01-10
+24,Sneha,Patel,sneha.patel24@gmail.com,9876543224,Vijayawada,Andhra Pradesh,India,2023-09-13,Basic,1996-06-27
+25,Vikram,Das,vikram.das25@gmail.com,9876543225,Bengaluru,Karnataka,India,2023-06-11,Premium,2000-05-19
+26,Anjali,Verma,anjali.verma26@gmail.com,9876543226,Hyderabad,Telangana,India,2024-08-23,Standard,1996-02-10
+27,Kiran,Rao,kiran.rao27@gmail.com,9876543227,Chennai,Tamil Nadu,India,2024-01-29,Basic,1989-07-23
+28,Meena,Iyer,meena.iyer28@gmail.com,9876543228,Mumbai,Maharashtra,India,2023-04-04,Premium,1993-02-09
+29,Ravi,Singh,ravi.singh29@gmail.com,9876543229,Pune,Maharashtra,India,2024-08-15,Standard,1989-10-15
+30,Pooja,Nair,pooja.nair30@gmail.com,9876543230,Delhi,Delhi,India,2024-04-21,Basic,1990-04-07
+31,Rahul,Sharma,rahul.sharma31@gmail.com,9876543231,Kochi,Kerala,India,2025-02-17,Premium,1994-03-27
+32,Priya,Reddy,priya.reddy32@gmail.com,9876543232,Vijayawada,Andhra Pradesh,India,2025-07-17,Standard,1996-03-07
+33,Arun,Kumar,arun.kumar33@gmail.com,9876543233,Bengaluru,Karnataka,India,2023-11-30,Basic,1996-04-20
+34,Sneha,Patel,sneha.patel34@gmail.com,9876543234,Hyderabad,Telangana,India,2024-12-28,Premium,1992-09-12
+35,Vikram,Das,vikram.das35@gmail.com,9876543235,Chennai,Tamil Nadu,India,2024-06-30,Standard,1989-08-07
+36,Anjali,Verma,anjali.verma36@gmail.com,9876543236,Mumbai,Maharashtra,India,2023-12-17,Basic,1999-12-24
+37,Kiran,Rao,kiran.rao37@gmail.com,9876543237,Pune,Maharashtra,India,2024-05-16,Premium,1991-08-31
+38,Meena,Iyer,meena.iyer38@gmail.com,9876543238,Delhi,Delhi,India,2025-08-04,Standard,1996-07-05
+39,Ravi,Singh,ravi.singh39@gmail.com,9876543239,Kochi,Kerala,India,2024-07-06,Basic,2000-06-28
+40,Pooja,Nair,pooja.nair40@gmail.com,9876543240,Vijayawada,Andhra Pradesh,India,2024-03-25,Premium,1995-04-10
+41,Rahul,Sharma,rahul.sharma41@gmail.com,9876543241,Bengaluru,Karnataka,India,2023-04-25,Standard,1993-02-19
+42,Priya,Reddy,priya.reddy42@gmail.com,9876543242,Hyderabad,Telangana,India,2023-03-07,Basic,1995-01-28
+43,Arun,Kumar,arun.kumar43@gmail.com,9876543243,Chennai,Tamil Nadu,India,2025-04-01,Premium,1994-01-02
+44,Sneha,Patel,sneha.patel44@gmail.com,9876543244,Mumbai,Maharashtra,India,2023-05-16,Standard,1992-09-24
+45,Vikram,Das,vikram.das45@gmail.com,9876543245,Pune,Maharashtra,India,2024-10-06,Basic,1992-10-07
+46,Anjali,Verma,anjali.verma46@gmail.com,9876543246,Delhi,Delhi,India,2025-10-19,Premium,1996-11-15
+47,Kiran,Rao,kiran.rao47@gmail.com,9876543247,Kochi,Kerala,India,2025-07-28,Standard,1991-03-16
+48,Meena,Iyer,meena.iyer48@gmail.com,9876543248,Vijayawada,Andhra Pradesh,India,2024-06-26,Basic,1991-02-17
+49,Ravi,Singh,ravi.singh49@gmail.com,9876543249,Bengaluru,Karnataka,India,2024-05-20,Premium,2000-08-03
+,,,,,,,,,,

@@ -1,0 +1,111 @@
+order_id,customer_id,order_date,order_status,payment_method,shipping_city,shipping_state,total_amount,discount_amount,shipping_cost
+1001,29,2026-07-11,Returned,Card,Pune,Maharashtra,10642.04,1223.36,173.61
+1002,36,2025-11-03,Completed,NetBanking,Mumbai,Maharashtra,13996.81,207.17,46.55
+1003,7,2026-07-21,Completed,NetBanking,Kochi,Kerala,2585.08,218.51,66.83
+1004,41,2025-09-28,Completed,Card,Bengaluru,Karnataka,7729.51,502.24,165.89
+1005,18,2025-02-15,Returned,NetBanking,Hyderabad,Telangana,352.12,81.46,57.16
+1006,29,2026-07-19,Completed,Card,Pune,Maharashtra,10673.31,1121.81,237.36
+1007,45,2025-06-02,Pending,UPI,Pune,Maharashtra,8320.18,1669.19,118.85
+1008,3,2025-11-12,Completed,NetBanking,Chennai,Tamil Nadu,5660.38,1584.49,68.32
+1009,16,2025-04-16,Cancelled,UPI,Vijayawada,Andhra Pradesh,5499.08,923.65,232.93
+1010,16,2025-06-16,Cancelled,Card,Vijayawada,Andhra Pradesh,14650.23,1621.54,61.25
+1011,22,2026-02-26,Completed,NetBanking,Delhi,Delhi,12092.86,1728.13,56.62
+1012,45,2025-04-21,Cancelled,UPI,Pune,Maharashtra,5923.36,68.81,65.9
+1013,30,2025-12-25,Completed,UPI,Delhi,Delhi,4786.31,1142.03,25.44
+1014,13,2026-02-13,Completed,NetBanking,Pune,Maharashtra,5125.45,1329.06,167.54
+1015,26,2026-07-04,Completed,UPI,Hyderabad,Telangana,5167.9,42.79,153.54
+1016,17,2025-02-09,Returned,NetBanking,Bengaluru,Karnataka,1893.52,246.86,120.37
+1017,33,2025-04-29,Completed,Card,Bengaluru,Karnataka,5962.37,1031.35,183.02
+1018,1,2026-06-17,Returned,UPI,Bengaluru,Karnataka,13905.95,1076.9,103.77
+1019,5,2025-12-05,Completed,NetBanking,Pune,Maharashtra,9460.38,1326.77,136.64
+1020,43,2026-02-23,Pending,UPI,Chennai,Tamil Nadu,5094.89,1065.66,64.12
+1021,43,2026-01-24,Pending,NetBanking,Chennai,Tamil Nadu,10256.57,1805.61,113.4
+1022,1,2025-11-08,Pending,NetBanking,Bengaluru,Karnataka,4517.63,582.62,126.95
+1023,29,2025-08-07,Returned,UPI,Pune,Maharashtra,7814.26,1587.47,171.54
+1024,19,2026-06-12,Completed,UPI,Chennai,Tamil Nadu,10058.65,1238.52,174.74
+1025,15,2025-07-23,Cancelled,Card,Kochi,Kerala,2466.1,34.19,124.75
+1026,41,2026-08-13,Cancelled,Cash,Bengaluru,Karnataka,3158.2,659.77,76.12
+1027,42,2025-01-06,Completed,Cash,Hyderabad,Telangana,13422.1,1720.88,70.33
+1028,45,2026-06-15,Completed,Cash,Pune,Maharashtra,7128.88,1114.81,50.67
+1029,30,2026-06-28,Cancelled,Cash,Delhi,Delhi,14822.02,1190.9,211.03
+1030,36,2026-04-02,Cancelled,Cash,Mumbai,Maharashtra,13488.96,1487.31,79.61
+1031,16,2025-10-11,Returned,UPI,Vijayawada,Andhra Pradesh,11557.46,1042.6,83.16
+1032,5,2025-10-20,Pending,Card,Pune,Maharashtra,3747.06,377.53,51.83
+1033,15,2026-01-28,Completed,Cash,Kochi,Kerala,10501.06,1412.84,113.75
+1034,35,2026-04-23,Cancelled,Cash,Chennai,Tamil Nadu,6411.88,397.86,228.11
+1035,38,2025-01-21,Cancelled,Cash,Delhi,Delhi,12893.96,1531.19,21.36
+1036,23,2025-11-02,Cancelled,UPI,Kochi,Kerala,11376.08,1706.9,132.29
+1037,18,2026-03-23,Returned,Cash,Hyderabad,Telangana,7438.94,777.71,186.56
+1038,30,2025-05-11,Cancelled,Card,Delhi,Delhi,14716.61,1068.25,39.31
+1039,28,2025-05-19,Completed,Cash,Mumbai,Maharashtra,13042.71,363.46,95.29
+1040,30,2025-12-01,Completed,Cash,Delhi,Delhi,5261.26,1388.4,78.02
+1041,6,2026-04-27,Completed,UPI,Delhi,Delhi,584.93,94.66,169.53
+1042,50,2025-02-11,Completed,Card,Hyderabad,Telangana,11387.23,1899.22,162.91
+1043,16,2025-05-10,Completed,Cash,Vijayawada,Andhra Pradesh,7261.35,228.78,180.88
+1044,50,2026-01-13,Returned,Card,Hyderabad,Telangana,2766.5,503.99,198.89
+1045,11,2025-11-15,Completed,Cash,Chennai,Tamil Nadu,1889.05,14.55,111.23
+1046,46,2025-07-23,Returned,UPI,Delhi,Delhi,1417.15,293.61,43.44
+1047,50,2025-11-05,Completed,Card,Hyderabad,Telangana,12799.31,1200.82,99.86
+1048,28,2026-01-15,Completed,Cash,Mumbai,Maharashtra,1313.66,255.2,209.14
+1049,7,2026-03-20,Cancelled,UPI,Kochi,Kerala,14423.58,1271.17,120.16
+1050,47,2026-06-19,Pending,Cash,Kochi,Kerala,14492.46,540.16,126.92
+1051,47,2025-10-02,Completed,NetBanking,Kochi,Kerala,5037.88,371.03,222.78
+1052,16,2026-04-21,Completed,Card,Vijayawada,Andhra Pradesh,8676.79,1336.38,133.69
+1053,21,2025-07-06,Completed,NetBanking,Pune,Maharashtra,7466.98,709.65,84.32
+1054,39,2025-10-10,Completed,Card,Kochi,Kerala,8470.13,1033.25,75.51
+1055,27,2026-05-16,Cancelled,Cash,Chennai,Tamil Nadu,8461.09,480.65,123.08
+1056,2,2025-04-06,Completed,NetBanking,Hyderabad,Telangana,4625.26,561.14,172.71
+1057,24,2026-04-30,Returned,NetBanking,Vijayawada,Andhra Pradesh,8436.05,687.51,100.92
+1058,30,2025-10-05,Returned,UPI,Delhi,Delhi,4807.36,332.48,92.58
+1059,48,2026-07-03,Completed,UPI,Vijayawada,Andhra Pradesh,14277.9,1380.33,189.88
+1060,18,2026-06-22,Completed,NetBanking,Hyderabad,Telangana,9072.82,1961.02,72.32
+1061,12,2025-11-06,Completed,Card,Mumbai,Maharashtra,507.98,81.4,244.09
+1062,36,2025-10-27,Cancelled,Card,Mumbai,Maharashtra,10552.04,252.56,220.73
+1063,37,2025-10-19,Completed,Card,Pune,Maharashtra,7200.14,880.94,78.07
+1064,31,2025-04-27,Completed,Card,Kochi,Kerala,12385.1,801.41,54.9
+1065,37,2025-11-08,Pending,Cash,Pune,Maharashtra,1552.16,115.57,159.45
+1066,40,2025-08-20,Cancelled,NetBanking,Vijayawada,Andhra Pradesh,11702.7,760.76,217.84
+1067,28,2025-11-09,Returned,Card,Mumbai,Maharashtra,8658.85,120.46,237.95
+1068,14,2025-08-05,Completed,UPI,Delhi,Delhi,4190.3,102.06,146.96
+1069,11,2025-01-03,Cancelled,NetBanking,Chennai,Tamil Nadu,6305.21,1303.99,27.51
+1070,19,2025-10-17,Returned,UPI,Chennai,Tamil Nadu,10633.92,908.06,232.5
+1071,41,2025-07-22,Returned,UPI,Bengaluru,Karnataka,6549.54,1069.99,228.93
+1072,10,2025-03-15,Pending,NetBanking,Hyderabad,Telangana,1176.68,279.8,121.01
+1073,30,2025-11-08,Pending,Cash,Delhi,Delhi,10586.09,1885.35,120.68
+1074,39,2025-02-10,Pending,NetBanking,Kochi,Kerala,13374.52,1469.07,25.95
+1075,15,2026-08-13,Returned,NetBanking,Kochi,Kerala,8930.71,41.49,152.54
+1076,49,2025-06-29,Completed,UPI,Bengaluru,Karnataka,7216.36,1303.02,249.3
+1077,28,2026-05-19,Cancelled,NetBanking,Mumbai,Maharashtra,14545.11,940.02,93.84
+1078,7,2025-06-14,Completed,Cash,Kochi,Kerala,5148.11,1071.33,207.12
+1079,36,2025-02-07,Completed,Card,Mumbai,Maharashtra,6985.94,629.03,243.14
+1080,26,2026-06-11,Pending,Cash,Hyderabad,Telangana,12426.43,2.3,115.05
+1081,13,2026-06-15,Returned,Cash,Pune,Maharashtra,5618.16,1274.95,194.8
+1082,14,2025-10-01,Cancelled,Cash,Delhi,Delhi,8373.53,1855.35,47.93
+1083,41,2025-09-03,Completed,Cash,Bengaluru,Karnataka,10733.81,621.5,41.44
+1084,8,2026-04-18,Completed,Cash,Vijayawada,Andhra Pradesh,14221.79,1295.42,234.51
+1085,19,2026-06-06,Cancelled,Cash,Chennai,Tamil Nadu,10669.55,830.98,76.06
+1086,36,2025-05-29,Pending,UPI,Mumbai,Maharashtra,5938.71,1642.41,218.73
+1087,18,2026-03-01,Completed,Card,Hyderabad,Telangana,5296.17,1251.57,85.05
+1088,20,2026-08-17,Completed,Cash,Mumbai,Maharashtra,14983.86,979.28,143.87
+1089,23,2025-12-07,Cancelled,NetBanking,Kochi,Kerala,8413.19,1086.86,220.01
+1090,45,2025-09-02,Cancelled,Card,Pune,Maharashtra,8705.43,467.12,93.18
+1091,31,2026-01-26,Returned,UPI,Kochi,Kerala,5975.36,1189.73,133.93
+1092,3,2025-05-10,Completed,Cash,Chennai,Tamil Nadu,7683.68,1180.36,42.93
+1093,30,2025-01-16,Returned,UPI,Delhi,Delhi,10919.92,819.96,37.21
+1094,17,2025-12-13,Completed,NetBanking,Bengaluru,Karnataka,9461.91,794.97,216.04
+1095,35,2026-01-25,Cancelled,Card,Chennai,Tamil Nadu,14325.85,1253.6,162.02
+1096,16,2025-10-22,Cancelled,Card,Vijayawada,Andhra Pradesh,14962.16,1493.53,194.89
+1097,46,2025-04-13,Completed,Card,Delhi,Delhi,6822.07,1388.0,94.61
+1098,4,2025-10-28,Completed,Cash,Mumbai,Maharashtra,5569.41,719.6,150.16
+1099,12,2025-06-24,Cancelled,UPI,Mumbai,Maharashtra,2873.52,525.42,134.46
+1100,38,2025-05-27,Cancelled,NetBanking,Delhi,Delhi,3713.17,710.59,173.37
+1101,30,2025-10-22,Cancelled,NetBanking,Delhi,Delhi,10260.88,315.95,247.16
+1102,20,2026-03-11,Completed,UPI,Mumbai,Maharashtra,10447.61,913.67,249.86
+1103,31,2025-04-20,Pending,NetBanking,Kochi,Kerala,3786.92,649.75,248.32
+1104,19,2025-01-23,Completed,Card,Chennai,Tamil Nadu,14675.78,1316.46,150.16
+1105,44,2025-02-20,Completed,UPI,Mumbai,Maharashtra,13686.07,1490.34,159.62
+1106,23,2025-08-13,Returned,UPI,Kochi,Kerala,9658.28,1241.78,164.5
+1107,41,2025-02-10,Pending,NetBanking,Bengaluru,Karnataka,4841.31,640.25,188.44
+1108,6,2025-10-30,Completed,UPI,Delhi,Delhi,5102.77,636.07,200.9
+1109,24,2026-06-28,Completed,NetBanking,Vijayawada,Andhra Pradesh,7676.38,545.05,230.23
+1110,31,2025-10-30,Completed,Cash,Kochi,Kerala,11274.42,677.43,241.47
