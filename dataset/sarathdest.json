@@ -1,0 +1,53 @@
+{
+	"name": "sarathdest",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_ADLS_GEN2",
+			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"FileName": {
+				"type": "string"
+			}
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": {
+					"value": "@dataset().FileName",
+					"type": "Expression"
+				},
+				"fileSystem": "landing"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "{\"purchase_order_id\":\"PO002\"",
+				"type": "String"
+			},
+			{
+				"name": "\"supplier_id\":\"S001\"",
+				"type": "String"
+			},
+			{
+				"name": "\"product_id\":\"P001\"",
+				"type": "String"
+			},
+			{
+				"name": "\"quantity\":\"40\"",
+				"type": "String"
+			},
+			{
+				"name": "\"updated_at\":\"2026-11-16T07:00:00Z\"}",
+				"type": "String"
+			}
+		]
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
